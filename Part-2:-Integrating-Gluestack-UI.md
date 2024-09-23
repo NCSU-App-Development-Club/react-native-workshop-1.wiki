@@ -43,3 +43,5 @@
 <img src="https://github.com/NCSU-App-Development-Club/react-native-workshop-1/blob/main/wiki-images/Part%202-2.jpeg?raw=true" alt="drawing" width="256" style="margin: auto" align="center"/>
 </p>
 
+**Next up:** [Part 3](https://github.com/NCSU-App-Development-Club/react-native-workshop-1/wiki/Part-3:-Final-Touches)
+
