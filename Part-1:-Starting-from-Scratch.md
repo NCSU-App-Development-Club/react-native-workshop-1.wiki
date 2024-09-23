@@ -89,6 +89,8 @@ the count appropriately:
 Try implementing the same logic with regular JavaScript variables and see if it works (hint: it won't). If you're interested in why,
 read [this](https://react.dev/learn/state-a-components-memory).
 
+**Next up:** [Part 2](https://github.com/NCSU-App-Development-Club/react-native-workshop-1/wiki/Part-2:-Integrating-Gluestack-UI)
+
 
 
 
